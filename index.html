@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); 
+      width: 550px;
+      margin: 100px auto;
+      justify-items: center; 
+    }
+    
+    .tooltip {
+      position: relative; 
+      display:inline-block; 
+    }
+
+    .tooltip-text {
+      visibility: hidden;
+      width:100px;
+      height: 60px;
+      background-color: lightblue;
+      color:white;
+      text-align:center;
+      padding: 5px;
+      border-radius: 5px;
+      position:absolute; 
+      top: 50%;
+      z-index: 1; 
+    } 
+
+    .tooltip-right .tooltip-text {
+      left: 105%;
+    }
+
+    .tooltip-left .tooltip-text {
+      right: 105%;
+    }
+
+    .tooltip:hover .tooltip-text {
+      visibility: visible;
+    }
+
+    body {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Groccery Store</h1>
+  
+  
+  <div class = "image-grid">
+    <div class = "tooltip tooltip-left">
+      <img src = "https://cdn-gx-aria-media.osp.opera.software/public/generated_images/6a43541d-b39c-11f0-9aa5-6d3b1f72f853/1761614849730/sample_0.jpg" width = "250" height = "250">
+
+      <p class = "tooltip-text">
+        Peanut Butter <br>
+        Price : $5 <br>
+        Unit: 1 <br>
+      </p>
+    </div>
+
+    <div class = "tooltip tooltip-right">
+      <img src = "https://cdn-gx-aria-media.osp.opera.software/public/generated_images/6a43541d-b39c-11f0-9aa5-6d3b1f72f853/1762823088662/sample_0.jpg" width = "250" height = "250">
+
+      <p class = "tooltip-text">
+        Rice <br>
+        Price : $18 <br>
+        Unit: 1 <br>
+      </p>
+    </div>
+
+    <div class = "tooltip tooltip-left">
+      <img src = "https://cdn-gx-aria-media.osp.opera.software/public/generated_images/6a43541d-b39c-11f0-9aa5-6d3b1f72f853/1762823230271/sample_0.jpg" width = "250" height = "250">
+
+      <p class = "tooltip-text">
+        Chips <br>
+        Price : $4 <br>
+        Unit: 1 <br>
+      </p>
+    </div>
+
+    <div class = "tooltip tooltip-right">
+      <img src = "https://cdn-gx-aria-media.osp.opera.software/public/generated_images/6a43541d-b39c-11f0-9aa5-6d3b1f72f853/1762823352095/sample_0.jpg" width = "250" height = "250">
+
+      <p class = "tooltip-text">
+        Apple <br>
+        Price : $1 <br>
+        Unit: 1 <br>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
